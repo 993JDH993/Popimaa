@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#102857"/>
+  <circle cx="256" cy="256" r="194" fill="none" stroke="#dce8f7" stroke-width="8"/>
+  <circle cx="256" cy="256" r="170" fill="none" stroke="#dce8f7" stroke-opacity=".5" stroke-width="2"/>
+  <path d="M158 282c37-18 70-18 98 0 28-18 61-18 98 0v78c-37-18-70-18-98 0-28-18-61-18-98 0z" fill="none" stroke="#fff" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M256 282v78" fill="none" stroke="#fff" stroke-width="9"/>
+  <path d="M185 303h43m-43 20h38m61-20h43m-43 20h38" fill="none" stroke="#dce8f7" stroke-width="6" stroke-linecap="round"/>
+  <text x="256" y="220" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="61" font-weight="700" letter-spacing="9">POP</text>
+  <text x="256" y="417" text-anchor="middle" fill="#dce8f7" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="5">IXTISOSLASHTIRILGAN MAKTAB</text>
+</svg>

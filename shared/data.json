@@ -1,0 +1,66 @@
+{
+  "schoolName": "Pop tumani ixtisoslashtirilgan maktabi",
+  "tagline": "Bilim, izlanish va yuksak marralar sari",
+  "heroTitle": "Kelajak salohiyatini bugundan rivojlantiramiz",
+  "heroDescription": "Pop tumani ixtisoslashtirilgan maktabi — bilim, izlanish va ijodkorlikni qadrlaydigan ta’lim maskani.",
+  "heroVideoUrl": "",
+  "logoUrl": "",
+  "about": {
+    "eyebrow": "Maktab haqida",
+    "title": "Har bir o‘quvchi uchun katta imkoniyatlar",
+    "history": "Maktab tarixi haqidagi ma’lumot tez orada kiritiladi.",
+    "direction": "Ta’lim yo‘nalishlari va o‘quv dasturlari haqidagi ma’lumotlar tez orada kiritiladi.",
+    "imageUrl": "",
+    "advantages": [
+      "Chuqurlashtirilgan fan ta’limi",
+      "Zamonaviy o‘quv muhiti",
+      "Har bir o‘quvchiga individual yondashuv"
+    ]
+  },
+  "facilities": [
+    { "id": "facility-1", "title": "Fan laboratoriyalari", "description": "Amaliy tajriba va izlanishlar uchun zamonaviy laboratoriyalar.", "icon": "flask-conical", "imageUrl": "" },
+    { "id": "facility-2", "title": "Kompyuter xonalari", "description": "Raqamli savodxonlik va zamonaviy texnologiyalar uchun qulay muhit.", "icon": "monitor", "imageUrl": "" },
+    { "id": "facility-3", "title": "Kutubxona", "description": "Mutolaa, mustaqil ta’lim va ijodiy izlanishlar maskani.", "icon": "book-open", "imageUrl": "" },
+    { "id": "facility-4", "title": "Sport zali", "description": "Sog‘lom turmush va jismoniy rivojlanish uchun sharoit.", "icon": "trophy", "imageUrl": "" }
+  ],
+  "teachers": [
+    { "id": "teacher-1", "name": "Ism Familiya", "subject": "Matematika fani o‘qituvchisi", "certificates": "Sertifikat ma’lumotini kiriting", "achievement": "Yutuqlar haqida qisqa ma’lumot", "imageUrl": "" },
+    { "id": "teacher-2", "name": "Ism Familiya", "subject": "Informatika fani o‘qituvchisi", "certificates": "Sertifikat ma’lumotini kiriting", "achievement": "Yutuqlar haqida qisqa ma’lumot", "imageUrl": "" },
+    { "id": "teacher-3", "name": "Ism Familiya", "subject": "Ingliz tili fani o‘qituvchisi", "certificates": "Sertifikat ma’lumotini kiriting", "achievement": "Yutuqlar haqida qisqa ma’lumot", "imageUrl": "" }
+  ],
+  "achievements": [
+    { "id": "achievement-1", "student": "O‘quvchi ismi", "category": "Fan olimpiadasi", "award": "Natija yoki sovrin nomi", "year": "20XX", "imageUrl": "" },
+    { "id": "achievement-2", "student": "O‘quvchi ismi", "category": "Xalqaro sertifikat", "award": "Sertifikat darajasi yoki ball", "year": "20XX", "imageUrl": "" },
+    { "id": "achievement-3", "student": "O‘quvchi ismi", "category": "Ko‘rik-tanlov", "award": "Yutuq nomi", "year": "20XX", "imageUrl": "" }
+  ],
+  "certificates": [
+    { "id": "certificate-math-1", "subject": "Matematika", "student": "O‘quvchi ismi 01", "title": "Matematika sertifikati", "result": "Sertifikat darajasi yoki ball", "year": "20XX", "imageUrl": "" },
+    { "id": "certificate-math-2", "subject": "Matematika", "student": "O‘quvchi ismi 02", "title": "Matematika sertifikati", "result": "Sertifikat darajasi yoki ball", "year": "20XX", "imageUrl": "" },
+    { "id": "certificate-english-1", "subject": "Ingliz tili", "student": "O‘quvchi ismi 01", "title": "Ingliz tili sertifikati", "result": "Sertifikat darajasi yoki ball", "year": "20XX", "imageUrl": "" },
+    { "id": "certificate-english-2", "subject": "Ingliz tili", "student": "O‘quvchi ismi 02", "title": "Ingliz tili sertifikati", "result": "Sertifikat darajasi yoki ball", "year": "20XX", "imageUrl": "" },
+    { "id": "certificate-history-1", "subject": "Tarix", "student": "O‘quvchi ismi 01", "title": "Tarix fanidan sertifikat", "result": "Sertifikat darajasi yoki ball", "year": "20XX", "imageUrl": "" },
+    { "id": "certificate-history-2", "subject": "Tarix", "student": "O‘quvchi ismi 02", "title": "Tarix fanidan sertifikat", "result": "Sertifikat darajasi yoki ball", "year": "20XX", "imageUrl": "" },
+    { "id": "certificate-language-1", "subject": "Ona tili", "student": "O‘quvchi ismi 01", "title": "Ona tili sertifikati", "result": "Sertifikat darajasi yoki ball", "year": "20XX", "imageUrl": "" },
+    { "id": "certificate-language-2", "subject": "Ona tili", "student": "O‘quvchi ismi 02", "title": "Ona tili sertifikati", "result": "Sertifikat darajasi yoki ball", "year": "20XX", "imageUrl": "" }
+  ],
+  "events": [
+    { "id": "event-1", "title": "Tadbir 01", "date": "Sana keyin kiritiladi", "description": "Tadbir tafsilotlari tez orada kiritiladi.", "imageUrl": "" },
+    { "id": "event-2", "title": "Tadbir 02", "date": "Sana keyin kiritiladi", "description": "Tadbir tafsilotlari tez orada kiritiladi.", "imageUrl": "" },
+    { "id": "event-3", "title": "Tadbir 03", "date": "Sana keyin kiritiladi", "description": "Tadbir tafsilotlari tez orada kiritiladi.", "imageUrl": "" }
+  ],
+  "gallery": [
+    { "id": "gallery-1", "title": "Dars jarayoni", "imageUrl": "" },
+    { "id": "gallery-2", "title": "Maktab hayoti", "imageUrl": "" },
+    { "id": "gallery-3", "title": "Amaliy mashg‘ulot", "imageUrl": "" },
+    { "id": "gallery-4", "title": "Tadbirlar", "imageUrl": "" }
+  ],
+  "contact": {
+    "phone": "Telefon raqamini kiriting",
+    "email": "Elektron pochtani kiriting",
+    "telegram": "",
+    "facebook": "",
+    "instagram": "",
+    "address": "Pop tumani, Namangan viloyati — aniq manzilni kiriting",
+    "mapUrl": ""
+  }
+}
