@@ -1,0 +1,268 @@
+{
+  "schoolName": "Pop tumani ixtisoslashtirilgan maktabi",
+  "tagline": "Bilim, izlanish va yuksak marralar sari",
+  "heroTitle": "Kelajak salohiyatini bugundan rivojlantiramiz",
+  "heroDescription": "Pop tumani ixtisoslashtirilgan maktabi — bilim, izlanish va ijodkorlikni qadrlaydigan ta’lim maskani.",
+  "heroVideoUrl": "",
+  "logoUrl": "/uploads/efe583f2-399c-4ae3-bd61-a9209a42196c.jpg",
+  "about": {
+    "eyebrow": "Maktab haqida",
+    "title": "Har bir o‘quvchi uchun katta imkoniyatlar",
+    "history": "   Pop tumani ixtisoslashtirilgan maktabi O‘zbekiston Respublikasi Prezidentining 2022-yil 14-apreldagi PF-106-sonli Farmoni ijrosini ta’minlash maqsadida tashkil etilgan bo‘lib, 2024-yil 4-sentabrdan o‘z faoliyatini boshlagan.\n   Maktab Pop tumani, Kelachi MFY, Yoshlik ko‘chasi, 1-uyda joylashgan bo‘lib, 408 nafar o‘quvchiga mo‘ljallangan va hozirgi kunda bu yerda 284 nafar o‘quvchi ta'lim olmoqda. Ta'lim maskanida 29 nafar oliy ma’lumotli pedagoglar faoliyat yuritib, ulardan 20 nafari oliy, 7 nafari birinchi va 2 nafari ikkinchi toifaga ega. Shuningdek, barcha o‘qituvchilar o‘z mutaxassisligi bo‘yicha milliy sertifikatga, 12 nafari esa xalqaro sertifikatlarga ega.",
+    "direction": "",
+    "imageUrl": "/uploads/1c1eb1e5-2ede-4e68-bf1b-a80b767d0427.jpg",
+    "imageUrls": [
+      "/uploads/1c1eb1e5-2ede-4e68-bf1b-a80b767d0427.jpg"
+    ],
+    "advantages": [
+      "Chuqurlashtirilgan fan ta’limi",
+      "Zamonaviy o‘quv muhiti",
+      "Har bir o‘quvchiga individual yondashuv"
+    ]
+  },
+  "facilities": [
+    {
+      "id": "facility-1",
+      "title": "Fan laboratoriyalari",
+      "description": "Lorem ipsum dolor sit amet. Amaliy tajriba va izlanishlar uchun zamonaviy laboratoriyalar.",
+      "icon": "flask-conical",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "facility-2",
+      "title": "Kompyuter xonalari",
+      "description": "Lorem ipsum dolor sit amet. Raqamli savodxonlik va zamonaviy texnologiyalar uchun qulay muhit.",
+      "icon": "monitor",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "facility-3",
+      "title": "Kutubxona",
+      "description": "Lorem ipsum dolor sit amet. Mutolaa, mustaqil ta’lim va ijodiy izlanishlar maskani.",
+      "icon": "book-open",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "facility-4",
+      "title": "Sport zali",
+      "description": "Lorem ipsum dolor sit amet. Sog‘lom turmush va jismoniy rivojlanish uchun sharoit.",
+      "icon": "trophy",
+      "imageUrl": "",
+      "imageUrls": []
+    }
+  ],
+  "teachers": [
+    {
+      "id": "teacher-1",
+      "name": "Ism Famili",
+      "subject": "Matematika fani o‘qituvchisi",
+      "certificates": "Sertifikat ma’lumotini kiriting",
+      "achievement": "Yutuqlar haqida qisqa ma’lumot",
+      "imageUrl": "/uploads/a4aee362-5346-4683-b6b5-f8763c49c65c.jpg",
+      "imageUrls": [
+        "/uploads/a4aee362-5346-4683-b6b5-f8763c49c65c.jpg"
+      ]
+    },
+    {
+      "id": "teacher-2",
+      "name": "Ism Familiya",
+      "subject": "Informatika fani o‘qituvchisi",
+      "certificates": "Sertifikat ma’lumotini kiriting",
+      "achievement": "Yutuqlar haqida qisqa ma’lumot",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "teacher-3",
+      "name": "Ism Familiya",
+      "subject": "Ingliz tili fani o‘qituvchisi",
+      "certificates": "Sertifikat ma’lumotini kiriting",
+      "achievement": "Yutuqlar haqida qisqa ma’lumot",
+      "imageUrl": "",
+      "imageUrls": []
+    }
+  ],
+  "achievements": [
+    {
+      "id": "achievement-1",
+      "student": "O‘quvchi ismi",
+      "category": "Fan olimpiadasi",
+      "award": "Natija yoki sovrin nomi",
+      "year": "20XX",
+      "imageUrl": ""
+    },
+    {
+      "id": "achievement-2",
+      "student": "O‘quvchi ismi",
+      "category": "Xalqaro sertifikat",
+      "award": "Sertifikat darajasi yoki ball",
+      "year": "20XX",
+      "imageUrl": ""
+    },
+    {
+      "id": "achievement-3",
+      "student": "O‘quvchi ismi",
+      "category": "Ko‘rik-tanlov",
+      "award": "Yutuq nomi",
+      "year": "20XX",
+      "imageUrl": ""
+    }
+  ],
+  "certificates": [
+    {
+      "id": "certificate-math-1",
+      "subject": "Matematika",
+      "student": "O‘quvchi ismi 01",
+      "title": "Matematika sertifikati",
+      "result": "Sertifikat darajasi yoki ball",
+      "year": "20XX",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "certificate-math-2",
+      "subject": "Matematika",
+      "student": "O‘quvchi ismi 02",
+      "title": "Matematika sertifikati",
+      "result": "Sertifikat darajasi yoki ball",
+      "year": "20XX",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "certificate-english-1",
+      "subject": "Ingliz tili",
+      "student": "O‘quvchi ismi 01",
+      "title": "Ingliz tili sertifikati",
+      "result": "Sertifikat darajasi yoki ball",
+      "year": "20XX",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "certificate-english-2",
+      "subject": "Ingliz tili",
+      "student": "O‘quvchi ismi 02",
+      "title": "Ingliz tili sertifikati",
+      "result": "Sertifikat darajasi yoki ball",
+      "year": "20XX",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "certificate-history-1",
+      "subject": "Tarix",
+      "student": "O‘quvchi ismi 01",
+      "title": "Tarix fanidan sertifikat",
+      "result": "Sertifikat darajasi yoki ball",
+      "year": "20XX",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "certificate-history-2",
+      "subject": "Tarix",
+      "student": "O‘quvchi ismi 02",
+      "title": "Tarix fanidan sertifikat",
+      "result": "Sertifikat darajasi yoki ball",
+      "year": "20XX",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "certificate-language-1",
+      "subject": "Ona tili",
+      "student": "O‘quvchi ismi 01",
+      "title": "Ona tili sertifikati",
+      "result": "Sertifikat darajasi yoki ball",
+      "year": "20XX",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "certificate-language-2",
+      "subject": "Ona tili",
+      "student": "O‘quvchi ismi 02",
+      "title": "Ona tili sertifikati",
+      "result": "Sertifikat darajasi yoki ball",
+      "year": "20XX",
+      "imageUrl": "",
+      "imageUrls": []
+    }
+  ],
+  "events": [
+    {
+      "id": "event-1",
+      "title": "Tadbir 01",
+      "date": "Sana keyin kiritiladi",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Tadbir haqidagi ma’lumotni keyin kiriting.",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "event-2",
+      "title": "Tadbir 02",
+      "date": "Sana keyin kiritiladi",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Tadbir haqidagi ma’lumotni keyin kiriting.",
+      "imageUrl": "",
+      "imageUrls": []
+    },
+    {
+      "id": "event-3",
+      "title": "Tadbir 03",
+      "date": "Sana keyin kiritiladi",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Tadbir haqidagi ma’lumotni keyin kiriting.",
+      "imageUrl": "",
+      "imageUrls": []
+    }
+  ],
+  "gallery": [
+    {
+      "id": "84186a5a-7d68-42bd-abfe-6d5eda920cb1",
+      "title": "Surat 1",
+      "imageUrl": "/uploads/53abfe00-3c3a-4efa-aa3a-f0509a756892.png"
+    },
+    {
+      "id": "ec80dc6a-31da-49a3-9c1f-8fd1779aca66",
+      "title": "Surat 2",
+      "imageUrl": "/uploads/71d2e9ad-2e84-4a5c-a5e8-16dc51eaa02c.png"
+    },
+    {
+      "id": "527bc103-2392-4564-8fc0-e64cff47ebb0",
+      "title": "Surat 3",
+      "imageUrl": "/uploads/52ef7335-f6a6-4c0b-8edb-f92e6716d117.png"
+    },
+    {
+      "id": "b74a605b-786c-4dd4-b3ff-6ec253c52b77",
+      "title": "Surat 4",
+      "imageUrl": "/uploads/8faa659e-a41b-496a-989d-8e677fd4aabe.png"
+    },
+    {
+      "id": "243d8cbf-cf1e-4180-94c4-a638a35ebab2",
+      "title": "Surat 5",
+      "imageUrl": "/uploads/6dc710b5-f9d4-487d-a1c8-64637bd0df51.png"
+    },
+    {
+      "id": "65aceaff-cd38-4911-aa8d-e2920f3bb9cb",
+      "title": "Surat 6",
+      "imageUrl": "/uploads/69ba1df5-4a2a-4920-a904-5ffc6dec5eaa.png"
+    },
+    {
+      "id": "1256bf54-204d-4c90-802e-163423f401d7",
+      "title": "Surat 7",
+      "imageUrl": "/uploads/55fcf83f-2d9e-4d5c-90cf-502126e0dde5.png"
+    }
+  ],
+  "contact": {
+    "phone": "",
+    "email": "Elektron pochtani kiriting",
+    "telegram": "https://t.me/pop_im_itma",
+    "facebook": "",
+    "instagram": "",
+    "address": "Namangan viloyati, Pop tumani, Kelachi, Yoshlik ko'chasi - 1-uy",
+    "mapUrl": "https://www.google.com/maps?q=40.858735,71.122555&t=k&z=17&output=embed"
+  }
+}
